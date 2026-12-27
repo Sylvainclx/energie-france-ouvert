@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Énergie France ouvert — tableau de bord de l'électricité</title>
+  <meta name="description" content="Tableau de bord open data de l'électricité en France, construit uniquement à partir de jeux ODRE (RTE) sous Licence Ouverte v2.0 (Etalab).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <noscript><div class="noscript">Ce tableau de bord affiche les données du fichier <code>data/snapshot.json</code> à l'aide de JavaScript. Les données restent consultables directement dans ce fichier.</div></noscript>
+
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Énergie France ouvert</h1>
+        <p>Tableau de bord open data de l'électricité en France — nucléaire, mix de production, échanges aux frontières</p>
+      </div>
+      <nav class="topnav" aria-label="Navigation principale">
+        <a href="docs/manifeste_abondance_vivant.md">Manifeste</a>
+        <a href="docs/dossier_nucleaire_datacenters_v2_2.md">Dossier v2.2</a>
+        <a href="#methode">Méthode et licences</a>
+        <a href="https://github.com/Sylvainclx/energie-france-ouvert" rel="noopener">Dépôt GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="statusbar" id="statusbar" aria-live="polite">
+    <div class="wrap"><span>Chargement des données…</span></div>
+  </div>
+
+  <main class="wrap">
+    <div id="alertes"></div>
+
+    <section aria-labelledby="titre-kpi">
+      <h2 id="titre-kpi">Derniers indicateurs</h2>
+      <p class="lead">Valeurs du dernier point temps réel disponible dans éCO2mix (données provisoires), et puissance nucléaire installée au 31 décembre de la dernière année publiée.</p>
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <section aria-labelledby="titre-mix">
+      <h2 id="titre-mix">Mix électrique des dernières 48 heures</h2>
+      <div class="panel">
+        <h3>Consommation et production par filière, pas quart d'heure <span class="tag tr">temps réel</span></h3>
+        <p class="sub" id="mix-sub"></p>
+        <div class="legend" id="mix-legend"></div>
+        <div class="chart" id="chart-mix"></div>
+        <div class="meta" id="meta-mix"></div>
+      </div>
+      <div class="panel">
+        <h3>Contexte consolidé <span class="tag cons">consolidé / définitif</span></h3>
+        <p class="sub">Les données temps réel sont provisoires : elles sont ensuite remplacées par les données consolidées, puis définitives. Les deux statuts ne sont pas raccordés sur un même graphique.</p>
+        <div class="tablewrap" id="consdef"></div>
+        <div class="meta" id="meta-consdef"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titre-nuc">
+      <h2 id="titre-nuc">Nucléaire : production et parc installé</h2>
+      <div class="grid2">
+        <div class="panel">
+          <h3>Production nucléaire nette mensuelle (TWh)</h3>
+          <p class="sub" id="prodnuc-sub"></p>
+          <div class="legend" id="prodnuc-legend"></div>
+          <div class="chart" id="chart-prodnuc"></div>
+          <div class="meta" id="meta-prodnuc"></div>
+        </div>
+        <div class="panel">
+          <h3>Parc installé par filière au 31 décembre (MW)</h3>
+          <p class="sub" id="parc-sub"></p>
+          <div class="legend" id="parc-legend"></div>
+          <div class="chart" id="chart-parc"></div>
+          <div class="meta" id="meta-parc"></div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titre-flux">
+      <h2 id="titre-flux">Échanges commerciaux aux frontières</h2>
+      <div class="panel">
+        <h3>Extrêmes quotidiens du solde commercial (MW)</h3>
+        <p class="sub">Pour chaque jour : minimum et maximum du bilan des flux commerciaux sur l'ensemble des frontières. Positif = exportateur, négatif = importateur.</p>
+        <div class="legend" id="ext-legend"></div>
+        <div class="chart" id="chart-ext"></div>
+        <div class="meta" id="meta-ext"></div>
+      </div>
+      <div class="panel">
+        <h3>Solde commercial net journalier (GWh par jour) et annuel (TWh)</h3>
+        <p class="sub">Calculé à partir des imports et exports commerciaux horaires par frontière. Positif = exportateur net.</p>
+        <div class="legend" id="ie-legend"></div>
+        <div class="chart" id="chart-ie"></div>
+        <div class="tablewrap" id="ie-annuel"></div>
+        <div class="meta" id="meta-ie"></div>
+      </div>
+    </section>
+
+    <section id="methode" aria-labelledby="titre-methode">
+      <h2 id="titre-methode">Méthode, sources et licences</h2>
+
+      <h3>Sources de données</h3>
+      <p>Toutes les données affichées proviennent de six jeux publiés par RTE sur la plateforme ODRE, sous Licence Ouverte v2.0 (Etalab), consultés sans clé d'API. La licence déclarée de chaque jeu est contrôlée à chaque collecte.</p>
+      <div class="tablewrap">
+        <table id="sources">
+          <thead><tr><th>Jeu ODRE</th><th>Contenu utilisé</th><th>Licence déclarée</th><th>État de la collecte</th><th class="num">Lignes</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="small">Attribution : source RTE, via ODRE (odre.opendatasoft.com), <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" rel="noopener">Licence Ouverte v2.0 (Etalab)</a>. Conditions d'utilisation d'ODRE : <a href="https://odre.opendatasoft.com/pages/conditions-utilisation/" rel="noopener">odre.opendatasoft.com/pages/conditions-utilisation</a>.</p>
+
+      <h3>Définitions et formules</h3>
+      <ul class="clean">
+        <li><strong>Part du nucléaire dans la production</strong> = <code>nucleaire</code> ÷ somme des huit filières (<code>nucleaire</code>, <code>eolien</code>, <code>solaire</code>, <code>hydraulique</code>, <code>gaz</code>, <code>charbon</code>, <code>fioul</code>, <code>bioenergies</code>), au dernier point temps réel.</li>
+        <li><strong>Intensité carbone</strong> : champ <code>taux_co2</code> d'éCO2mix, estimation des émissions de carbone générées par la production d'électricité en France (g/kWh).</li>
+        <li><strong>Solde des échanges physiques</strong> : champ <code>ech_physiques</code>. Convention ODRE : négatif = France exportatrice, positif = France importatrice.</li>
+        <li><strong>Solde commercial instantané</strong> = somme des cinq champs <code>ech_comm_*</code> (Angleterre, Espagne, Italie, Suisse, Allemagne-Belgique), même convention de signe.</li>
+        <li><strong>Énergie sur une période</strong> = somme des puissances × durée du pas (0,25 h au quart d'heure ; 0,5 h à la demi-heure).</li>
+        <li><strong>Solde net exportateur sur une période</strong> = − somme (solde × durée du pas). Une valeur positive signifie que la France a été exportatrice nette sur la période.</li>
+        <li><strong>Production nucléaire mensuelle</strong> = somme des valeurs horaires de <code>production-nette-nucleaire</code> (GWh), par mois civil de Paris.</li>
+        <li><strong>Solde commercial net journalier</strong> (<code>imports-exports-commerciaux</code>) = somme, sur les lignes du jour, des dix colonnes directionnelles ; les colonnes d'import y sont inscrites en négatif.</li>
+      </ul>
+
+      <h3>Limites de lecture</h3>
+      <ul class="clean">
+        <li>Les données temps réel proviennent de télémesures complétées par des forfaits et estimations ; elles ne sont pas définitives.</li>
+        <li>Les échanges physiques et les échanges commerciaux diffèrent (flux de bouclage). Le tableau de bord indique toujours lequel il montre.</li>
+        <li>Un solde exportateur annuel ne mesure pas une capacité disponible à tout instant pour un nouvel usage. C'est pourquoi le nombre de pas de temps importateurs et la pointe d'importation sont indiqués en regard des soldes annuels.</li>
+        <li>La production « nette » de <code>production-nette-nucleaire</code> suit une convention dont le détail n'a pas été vérifié ; elle n'est pas rapprochée d'éCO2mix.</li>
+        <li>Le tableau de bord ne calcule aucune « modulation économique » du nucléaire : aucune donnée publique au pas horaire ne permet de séparer les causes d'une baisse de production.</li>
+      </ul>
+
+      <h3>Prix spot exclus</h3>
+      <p>Les prix spot français sont exclus de ce tableau de bord, sans limite de durée pour la première version. Les prix de marché de la zone France sont la propriété d'EPEX SPOT SE et de Nord Pool AS ; leur réutilisation, y compris l'affichage sur un site, est soumise à leurs conditions de licence et, pour un usage externe, à un contrat. Les conditions générales du portail de données RTE réservent de même ces données à un usage interne ou personnel. Aucune source de prix spot sous licence ouverte n'a été retenue. Le catalogue ODRE ne contient pas de jeu de prix spot.</p>
+
+      <h3>Mise à jour</h3>
+      <p>Le fichier <code>data/snapshot.json</code> est régénéré par le script <code>scripts/fetch_odre.py</code>, exécuté par GitHub Actions quatre fois par jour (toutes les six heures), à chaque envoi sur la branche <code>main</code> et à la demande. Si une source est indisponible, change de licence ou de schéma, la dernière version valide de ce jeu est conservée et un avertissement daté est affiché.</p>
+
+      <h3>Transparence</h3>
+      <p>Projet initié et dirigé par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI indépendantes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée.</p>
+
+      <h3>Licences du projet</h3>
+      <ul class="clean">
+        <li>Code : <a href="https://eupl.eu/1.2/fr/" rel="noopener">licence EUPL-1.2</a>.</li>
+        <li>Textes et documents : <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" rel="noopener">CC BY 4.0</a>.</li>
+        <li>Données publiques ODRE / RTE : <a href="https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf" rel="noopener">Licence Ouverte Etalab 2.0</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Données : RTE, via ODRE, Licence Ouverte v2.0 (Etalab). Les données temps réel sont provisoires.</p>
+      <p>Projet initié et dirigé par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI indépendantes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

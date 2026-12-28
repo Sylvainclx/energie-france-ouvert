@@ -2,9 +2,9 @@
 
 Nucléaire, data centers propres et tableau de bord open data de l'électricité en France.
 
-Ce dépôt réunit deux documents de fond et un tableau de bord public, factuel et neutre, qui présente des données vérifiables du système électrique français à partir de sources publiques primaires.
+Ce dépôt réunit quatre documents de fond et un tableau de bord public, factuel et neutre, qui présente des données vérifiables du système électrique français à partir de sources publiques primaires.
 
-**Tableau de bord en ligne (prévu) :** https://sylvainclx.github.io/energie-france-ouvert/
+**Tableau de bord en ligne :** https://sylvainclx.github.io/energie-france-ouvert/
 
 ## Contenu
 
@@ -12,6 +12,8 @@ Ce dépôt réunit deux documents de fond et un tableau de bord public, factuel 
 |---|---|
 | Manifeste « Sortir de la pénurie énergétique pour protéger le vivant » | [docs/manifeste_abondance_vivant.md](docs/manifeste_abondance_vivant.md) |
 | Dossier consolidé v2.2 — Nucléaire français, data centers propres et tableau de bord public | [docs/dossier_nucleaire_datacenters_v2_2.md](docs/dossier_nucleaire_datacenters_v2_2.md) |
+| Contexte européen et mondial 2026 : prix industriels Eurostat, contraintes de raccordement en Europe, 4 contraintes possibles en France, financement EPR2 et protocole de contre-vérification | [docs/contexte_europeen_mondial_2026.md](docs/contexte_europeen_mondial_2026.md) |
+| Executive Summary in English for international readers | [docs/executive_summary_en.md](docs/executive_summary_en.md) |
 | Tableau de bord (site statique) | [site/index.html](site/index.html) |
 | Script de collecte ODRE (Python 3, bibliothèque standard uniquement) | [scripts/fetch_odre.py](scripts/fetch_odre.py) |
 | Instantané des données | [site/data/snapshot.json](site/data/snapshot.json) |

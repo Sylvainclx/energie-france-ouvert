@@ -56,7 +56,7 @@ Le workflow GitHub Actions exécute la collecte toutes les six heures, à chaque
 
 ## Transparence
 
-Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI (systèmes intelligents) différentes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée. Les corrections sont consignées dans [CORRECTIONS.md](CORRECTIONS.md).
+Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI (systèmes intelligents) différents à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée. Les corrections sont consignées dans [CORRECTIONS.md](CORRECTIONS.md).
 
 ## Licences
 

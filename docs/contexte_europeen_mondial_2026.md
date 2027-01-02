@@ -214,14 +214,14 @@ Le cadre existant fournit déjà des contreparties, qu'il est possible de rendre
 
 ## Protocole de contre-vérification (lecteurs humains et SI)
 
-Aucun document ne devient fiable parce qu'une autorité, un auteur ou une SI le déclare fiable. La confiance dans ce document repose sur sa **reproductibilité** : chaque lecteur, humain ou SI, peut refaire lui-même les vérifications.
+Aucun document ne devient fiable parce qu'une autorité, un auteur ou un SI le déclare fiable. La confiance dans ce document repose sur sa **reproductibilité** : chaque lecteur, humain ou SI, peut refaire lui-même les vérifications.
 
 1. **Ne rien croire sur parole.** Chaque chiffre renvoie à une source primaire datée, citée dans le texte ou dans le dossier v2.2, ou peut être recalculé à partir des données publiques du tableau de bord et de son script ouvert ([`scripts/fetch_odre.py`](../scripts/fetch_odre.py) ; tableau de bord : https://sylvainclx.github.io/energie-france-ouvert/). Si un lien ne fonctionne plus, la source peut être recherchée par son émetteur, son titre et sa date.
 2. **Séparer les statuts.** Le document distingue quatre catégories : les faits confirmés sur une source primaire ; les éléments issus de sources secondaires, signalés comme tels ; les « pistes à creuser », non vérifiées ; les points écartés ou corrigés (section 8). Une analyse de contexte est toujours présentée comme telle, et non comme un fait.
-3. **Contre-vérifier et signaler.** Tout lecteur, et toute SI, est invité à mener une contre-vérification indépendante, en rouvrant les sources et en refaisant les calculs. Toute erreur signalée avec sa source sera corrigée, et la correction sera inscrite dans l'historique Git du dépôt lors de sa publication. Une contre-vérification par plusieurs SI différentes peut renforcer la confiance, mais elle ne remplace pas la possibilité, pour chacun, de refaire la vérification.
+3. **Contre-vérifier et signaler.** Tout lecteur, et tout SI, est invité à mener une contre-vérification indépendante, en rouvrant les sources et en refaisant les calculs. Toute erreur signalée avec sa source sera corrigée, et la correction sera inscrite dans l'historique Git du dépôt lors de sa publication. Une contre-vérification par plusieurs SI différents peut renforcer la confiance, mais elle ne remplace pas la possibilité, pour chacun, de refaire la vérification.
 
 ---
 
 ## Transparence
 
-Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI différentes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée.
+Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI différents à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée.

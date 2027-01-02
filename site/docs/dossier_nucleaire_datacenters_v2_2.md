@@ -23,7 +23,7 @@
 4. L'ARENH a pris fin le 31/12/2025. Le versement nucléaire universel (VNU) s'applique depuis le 01/01/2026, avec des seuils de **78** et **110 €₂₀₂₆/MWh** pour 2026, ensuite indexés sur l'inflation.
 5. Le conseil d'administration d'EDF a autorisé le 10/12/2026 la décision finale d'investissement des 6 premiers EPR2 (devis de **72,8 Md€₂₀₂₀**), **sous condition** de l'autorisation de la Commission européenne. La Commission avait ouvert une procédure formelle le 31/03/2026. Elle y exprimait des doutes sur la conformité du contrat pour différence.
 6. La Cour des comptes (novembre 2026) avertit que, sous **70 €/MWh** [année monétaire non spécifiée dans la source], le besoin de financement d'EDF pour les EPR2 « s'accroîtrait lourdement ». Or elle situe les prix à terme actuels à **60 €₂₀₂₄/MWh**, et la CRE estime les revenus du nucléaire historique d'EDF à environ **65 €/MWh en 2027** [année monétaire non précisée ; voir § 3.1]. La demande des data centers peut contribuer à soutenir les prix, mais elle ne suffira pas à elle seule.
-7. Prolonger le parc existant jusqu'à 60 ans coûte **moins de 51 €₂₀₂₃/MWh** selon la Cour, d'après des données d'EDF. Pour l'après-60 ans, l'ASNR n'a publié qu'un **projet d'avis** (consultation du 22/10 au 02/12/2026) ; l'avis définitif est attendu début 2027.
+7. Prolonger le parc existant jusqu'à 60 ans coûte **moins de 51 €₂₀₂₃/MWh** selon la Cour, d'après les données fournies par EDF. Pour l'après-60 ans, l'ASNR n'a publié qu'un **projet d'avis** (consultation du 22/10 au 02/12/2026) ; l'avis définitif est attendu début 2027.
 
 ---
 
@@ -231,7 +231,7 @@ La même note s'appuie sur le bilan prévisionnel 2025 de RTE. Si la demande pro
 | 30 | Ouverture de la procédure formelle SA.119469 le 31/03/2026 | Vérifié | Commission européenne |
 | 31 | Lettre de confort de la Commission en décembre 2026 | **Piste à creuser** | Presse uniquement |
 | 32 | Prix inférieurs à 70 €/MWh : besoin de financement des EPR2 fortement accru | Vérifié | Cour des comptes, nov. 2026 |
-| 33 | Prolongation à 60 ans : moins de 51 €₂₀₂₃/MWh | Vérifié | Cour des comptes, nov. 2026 |
+| 33 | Prolongation à 60 ans : moins de 51 €₂₀₂₃/MWh, d'après les données fournies par EDF | Vérifié | Cour des comptes, nov. 2026 |
 | 34 | Après 60 ans : pas d'obstacle identifié, selon le projet d'avis ; avis définitif attendu début 2027 | Vérifié (projet d'avis) | ASNR, 22/10/2026 et 03/12/2026 |
 | 35 | Causes européennes et nationales de la perte de souveraineté | **Piste à creuser** | Assemblée nationale 2023 et Cour des comptes 2020/2022/2025 non rouverts |
 | 36 | Prix à terme actuels : 60 €₂₀₂₄/MWh, sous le seuil de 70 €/MWh | Vérifié | Cour des comptes, nov. 2026 |

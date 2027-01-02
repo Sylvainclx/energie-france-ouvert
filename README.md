@@ -10,7 +10,8 @@ Ce dépôt réunit quatre documents de fond et un tableau de bord public, factue
 
 | Élément | Fichier |
 |---|---|
-| Manifeste « Sortir de la pénurie énergétique pour protéger le vivant » | [docs/manifeste_abondance_vivant.md](docs/manifeste_abondance_vivant.md) |
+| Manifeste « Sortir de la pénurie énergétique pour protéger le vivant » — note d'orientation personnelle de l'auteur, distincte des données et de la méthode, qui sont factuelles | [docs/manifeste_abondance_vivant.md](docs/manifeste_abondance_vivant.md) |
+| Corrections apportées | [CORRECTIONS.md](CORRECTIONS.md) |
 | Dossier consolidé v2.2 — Nucléaire français, data centers propres et tableau de bord public | [docs/dossier_nucleaire_datacenters_v2_2.md](docs/dossier_nucleaire_datacenters_v2_2.md) |
 | Contexte européen et mondial 2026 : prix industriels Eurostat, contraintes de raccordement en Europe, 4 contraintes possibles en France, financement EPR2 et protocole de contre-vérification | [docs/contexte_europeen_mondial_2026.md](docs/contexte_europeen_mondial_2026.md) |
 | Executive Summary in English for international readers | [docs/executive_summary_en.md](docs/executive_summary_en.md) |
@@ -55,7 +56,7 @@ Le workflow GitHub Actions exécute la collecte toutes les six heures, à chaque
 
 ## Transparence
 
-Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI différentes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée.
+Projet initié et tenu à jour à titre personnel par Sylvain Clavelloux, rédigé et vérifié avec l'appui de plusieurs SI (systèmes intelligents) différentes à partir de sources publiques primaires ; toute erreur signalée avec source sera corrigée. Les corrections sont consignées dans [CORRECTIONS.md](CORRECTIONS.md).
 
 ## Licences
 

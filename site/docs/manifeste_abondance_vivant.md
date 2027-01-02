@@ -1,5 +1,7 @@
 # Sortir de la pénurie énergétique pour protéger le vivant
 
+*Note d'orientation personnelle de l'auteur, distincte des données et de la méthode, qui sont factuelles.*
+
 
 ---
 
@@ -14,7 +16,7 @@ Deux constats simples en découlent :
 
 ### Le cas français : un atout à transformer en méthode
 
-La France dispose déjà d'une base rare : un parc nucléaire qui a produit **373,0 TWh** en 2025, un solde exportateur annuel record de **92,3 TWh** (sans confondre ce solde annuel avec une disponibilité permanente à la pointe d'hiver), une prolongation du parc existant à 60 ans estimée sous **51 €₂₀₂₃/MWh** (Cour des comptes, d'après EDF, sous réserve des autorisations de sûreté), et une décision d'investissement d'EDF du **10 décembre 2026** pour six premiers EPR2 — sous réserve de l'accord de la Commission européenne sur le financement, et avec un risque économique bien réel puisque les prix à terme évoluent déjà autour de **60 €₂₀₂₄/MWh**, sous le seuil d'alerte de **70 €/MWh** pointé par la Cour des comptes.
+La France dispose déjà d'une base rare : un parc nucléaire qui a produit **373,0 TWh** en 2025, un solde exportateur annuel record de **92,3 TWh** (sans confondre ce solde annuel avec une disponibilité permanente à la pointe d'hiver), une prolongation du parc existant à 60 ans estimée sous **51 €₂₀₂₃/MWh** (Cour des comptes, d'après les données fournies par EDF, sous réserve des autorisations de sûreté), et une décision d'investissement d'EDF du **10 décembre 2026** pour six premiers EPR2 — sous réserve de l'accord de la Commission européenne sur le financement, et avec un risque économique bien réel puisque les prix à terme évoluent déjà autour de **60 €₂₀₂₄/MWh**, sous le seuil d'alerte de **70 €/MWh** pointé par la Cour des comptes.
 
 Dans le même temps, des projets industriels et numériques bas-carbone cherchent à s'implanter : **21 GW** de projets de data centers étaient réservés sur le réseau RTE en décembre 2026 (un volume qui inclut des sur-réservations : RTE ne retient qu'environ **4,5 GW** mis en service d'ici 2030, et les sites récents n'appellent en pratique qu'une fraction de la puissance demandée). Ce qui manque pour transformer cet atout en prospérité durable n'est ni un slogan ni un combat partisan : c'est la levée méthodique des verrous concrets — délais de raccordement réseau, visibilité contractuelle de long terme, efficacité énergétique et hydrique réelle, valorisation de la chaleur fatale, et transparence publique sur les données du système électrique.
 
